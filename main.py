@@ -1,1 +1,4 @@
-print("asedrtfgyhuijkljhgfdesdtrfgyhjkmjhgytfredrfghjkluytfrdrfghjkl;juhyghjkjuhygtf perulindo")
+import random
+
+while True:
+    print(random.randint(1, 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000))
